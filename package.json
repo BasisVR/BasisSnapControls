@@ -1,11 +1,14 @@
 {
   "name": "com.basis.addon.snapcontrols",
   "displayName": "Basis Snap Controls",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Add-on snap-detent controls for Basis worlds: rotary knobs, levers, switches, and per-detent activation targets driven by snap-point markers.",
   "author": {
     "name": "BasisVR",
     "url": "https://github.com/BasisVR"
+  },
+  "basis": {
+    "from": "2026-12-29"
   },
   "vpmDependencies": {
     "com.basis.common": "0.0.1",

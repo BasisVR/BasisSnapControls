@@ -103,7 +103,7 @@ namespace Basis.Scripts.BasisSdk.Interactions
                 && input.TryGetRole(out BasisBoneTrackedRole role)
                 && Inputs.TryGetByRole(role, out BasisInputWrapper found)
                 && found.GetState() == BasisInteractInputState.Ignored
-                && IsWithinRange(found.BoneControl.OutgoingWorldData.position, InteractRange);
+                && IsWithinRange(found.BoneControl.InteractionWorldData.position, InteractRange);
         }
 
         public override bool CanInteract(BasisInput input)
@@ -115,7 +115,7 @@ namespace Basis.Scripts.BasisSdk.Interactions
                 && input.TryGetRole(out BasisBoneTrackedRole role)
                 && Inputs.TryGetByRole(role, out BasisInputWrapper found)
                 && found.GetState() == BasisInteractInputState.Hovering
-                && IsWithinRange(found.BoneControl.OutgoingWorldData.position, InteractRange);
+                && IsWithinRange(found.BoneControl.InteractionWorldData.position, InteractRange);
         }
 
         public override bool IsHoveredBy(BasisInput input)

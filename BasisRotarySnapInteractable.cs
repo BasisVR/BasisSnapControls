@@ -133,7 +133,7 @@ namespace Basis.Scripts.BasisSdk.Interactions
             int snapCount = snapPoints.Length;
             if (snapCount == 0) return CurrentIndex;
 
-            Vector3 handPos = interacting.BoneControl.OutgoingWorldData.position;
+            Vector3 handPos = interacting.BoneControl.InteractionWorldData.position;
             bool isHandRole = interacting.Role == BasisBoneTrackedRole.LeftHand
                               || interacting.Role == BasisBoneTrackedRole.RightHand;
             float grabReach = GrabRadius * 2f;
